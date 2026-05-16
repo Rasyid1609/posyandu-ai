@@ -3,6 +3,7 @@ import Sidebar from './Sidebar'
 import DashboardHeader from './DashboardHeader'
 import StatsSection from './StatsSection'
 import AiInsightCard from './AiInsightCard'
+import RecentActivity from './RecentActivity'
 
 export default function DashboardLayout() {
     return (
@@ -43,7 +44,7 @@ export default function DashboardLayout() {
                         <AiInsightCard />
                     </section>
 
-
+                    <RecentActivity />
                 </div>
             </main>
         </div>
